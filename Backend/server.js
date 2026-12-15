@@ -10,11 +10,12 @@ const httpServer = http.createServer(app)
 initSocket(httpServer)
 
 connectDB()
-.catch((err) => {
-    console.error("MongoDB connection failed", err)
-    process.exit(1)
-})
-
-httpServer.listen(PORT, () => {
-    console.log(`app is running on port ${PORT}`)
-})
+    .then(() => {
+        httpServer.listen(PORT, () => {
+            console.log(`App is running on port ${PORT}`)
+        })
+    })
+    .catch((err) => {
+        console.error("MongoDB connection failed", err)
+        process.exit(1)
+    })

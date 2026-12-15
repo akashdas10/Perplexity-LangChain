@@ -4,7 +4,9 @@ import { sendEmail } from "../services/mail.service.js"
 
 const frontendUrl = (process.env.FRONTEND_URL || "http://localhost:5173").replace(/\/$/, "")
 const backendUrl = (process.env.BACKEND_URL || "http://localhost:3000").replace(/\/$/, "")
+
 const isProduction = process.env.NODE_ENV === "production"
+
 const authCookieOptions = {
     httpOnly: true,
     secure: isProduction,
@@ -177,7 +179,7 @@ export async function getMe (req, res) {
 
     res.status(200).json({
         message: "User details fetched successfully",
-        success: "true",
+        success: true,
         user
     })
 
