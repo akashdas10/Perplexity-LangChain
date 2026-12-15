@@ -1,0 +1,87 @@
+
+# ==========================================
+# Dependencies
+# ==========================================
+node_modules/
+**/node_modules/
+
+# ==========================================
+# Build output and compiled files
+# ==========================================
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Also ignore nested environment files
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Runtime and temporary files
+# ==========================================
+.tmp/
+.temp/
+.cache/
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================================
+# Deployment and hosting
+# ==========================================
+.vercel/
+.netlify/
+.render/
+
+# ==========================================
+# Testing
+# ==========================================
+.nyc_output/
+playwright-report/
+test-results/
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Editor and IDE files
+# ==========================================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==========================================
+# Debugging and miscellaneous
+# ==========================================
+*.swp
+*.swo
+*.bak
+*.orig
